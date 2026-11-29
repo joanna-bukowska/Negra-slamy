@@ -1,6 +1,6 @@
 [project]
 site_url = "https://www.example.com/"
-site_name = "Documentation"
+site_name = "Negra Oveja - slamy"
 # site_description = "Your project description"
 # site_author = "Your name"
 
@@ -11,8 +11,9 @@ site_name = "Documentation"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
+  { "Strona startowa" = "index.md" },
   { "Biblioteka Witomino" = "Biblioteka Witomino.md" },
+  { "Slam na Długiej" = "Slam na Długiej.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
@@ -54,8 +55,8 @@ features = [
 
 # logo = "assets/logo.png"
 
-# [project.theme.icon]
-# logo = "lucide/smile"
+[project.theme.icon]
+logo = "lucide/mic-vocal"
 
 # [project.theme.font]
 # text = "Inter"

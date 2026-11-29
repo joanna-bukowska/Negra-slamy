@@ -7,3 +7,151 @@ icon: lucide/book-open
 #### 18.11.2024
 
 ## Twój przytulas
+
+kiedy trzymasz mnie w swych ramionach<br>
+oddycham pełniej<br>
+umysł się wycisza<br>
+cały świat się od nas oddala<br>
+
+me myśli pieszczone są przez twe włosy<br>
+oddycham spokojniej<br>
+głowa odpoczywa<br>
+Ty stajesz się moim światem
+
+nie wypuszczaj mnie już nigdy z Twoich rąk<br>
+chcę tak oddychać<br>
+połączyć twe myśli z moimi<br>
+wspólnie budować nasz świat<br><br>
+
+#### 21.03.2025
+
+## Wiosenne dni
+
+wiosenne znów nastały dni<br>
+słonko czule muska nasze twarze<br>
+ociera słone kropelki na polikach<br>
+wskazuje promieniem dobre chwile<br>
+
+jednak kamienia na sercu<br>
+nie da się jego ciepłem stopić<br>
+mimo najlepszych chęci słońca<br>
+czarne myśli pozostają czarne<br>
+
+potrzeba ogromnych pokładów sił<br>
+regularnej samoopieki<br>
+czasu spokoju miłości<br>
+aby wąchać kwiaty od właściwej strony
+
+## Idąc ulicą
+
+zauważyłam Ciebie<br>
+moje serce wyrwało się z piersi<br>
+i pobiegło w Twoją stronę<br>
+aby chociaż tę jedną chwilę<br>
+przy Tobie być<br>
+oczy boją się podejść<br>
+odrzucenie może je zabić<br>
+mózg chciałby przyspieszyć czas<br>
+lecz niestety wszystko<br>
+pozostaje w bezruchu
+
+## Do zielonego
+
+ujrzałeś we mnie kobietę<br>
+obmacałeś słowem<br>
+przybiłeś się gwoździami<br>
+na dnie mej pamięci<br>
+zniknąłeś sobie<br>
+ale nie mnie<br>
+nie dbając co będzie potem
+
+z perspektywy czasu<br>
+oraz studiów<br>
+nad twoim przypadkiem<br>
+zrozumiałam co chciało<br>
+moje ciało<br>
+na pewno<br>
+nie ciebie
+
+## A co jeśli...?
+
+a co jeśli<br>
+czekałeś na mnie<br>
+a ja przyszłam punktualnie<br>
+lecz twój autobus się spóźnił
+
+a co jeśli<br>
+widziałeś już me lico<br>
+a ja tylko ogłoszeń tablicę<br>
+rozminęły się nasze oczy
+
+a co jeśli<br>
+powiedziałeś do mnie słowo<br>
+a ja z odwróconą głową<br>
+zasłuchana w swe myśli szłam dalej
+
+a co jeśli<br>
+zgubiłeś mój rysopis<br>
+a ja zapomniałam złożyć podpis<br>
+na kartach życia
+
+a co jeśli<br>
+A to nasza ulubiona litera<br>
+i mimo wysiłkowi co dech zapiera<br>
+nie uda nam się spotkać?<br><br>
+
+#### 17.11.2025
+
+## Będą otwierać Ci serce
+
+będą otwierać Ci serce<br>
+oby znaleźli tam mnie
+
+będą otwierać Ci serce<br>
+a moje kurczy się w strachu<br>
+przyspiesza<br>
+zwalnia<br>
+zamiera
+
+będą otwierać Ci serce<br>
+szkoda że nie umiem już modlić się do boga<br>
+chyba byłoby łatwiej
+
+będą otwierać Ci serce<br>
+otwiera się też nowy rozdział mych myśli<br>
+takich które wygnałabym daleko<br>
+na wieczną tułaczkę<br>
+bez możliwości powrotu
+
+będą otwierać Ci serce<br>
+ocieram łzy słowami przyjaciół<br>
+kałuża robi się coraz większa<br>
+użyję mopa<br>
+nie chcę byś ją odkrył
+
+będą otwierać Ci serce<br>
+mój strach jest większy niż Twój<br>
+a ból<br>
+oby był ludzki<br>
+taki zniosę
+
+będą otwierać Ci serce<br>
+przy okazji też i mnie
+
+## Z życiem do tyłu
+
+czuję się z życiem do tyłu<br>
+jakby ktoś zwrotnicę przestawił<br>
+a ja przespałam parę stacji<br>
+budzę się w środku pola<br>
+w mgle szukam właściwego kierunku<br>
+chłód przeszywa me ciało<br>
+oczy nie chcą być otwarte<br>
+ciało nie chce ruszyć z miejsca<br>
+ja nie chciałam zmian<br>
+zmiany chciały mnie<br>
+pożreć żywcem<br>
+ale walczę<br>
+bronię tego co moje<br>
+ile razy upadam<br>
+tyle razy wstaję
