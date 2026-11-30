@@ -13,11 +13,13 @@ site_name = "Negra Oveja - slamy"
 nav = [
   { "Strona startowa" = "index.md" },
   { "Biblioteka Witomino" = "Biblioteka Witomino.md" },
+  { "Slam Queerowy" = "Slam Queerowy.md" },
   { "Slam na Długiej" = "Slam na Długiej.md" },
   { "Tupot poetycki" = "Tupot Poetycki.md" },
   { "Pomorska Biblioteka Pedagogiczna" = "Pomorska Biblioteka Pedagogiczna.md" },
   { "Desdemona" = "Desdemona.md" },
   { "Sopoteka" = "Sopoteka.md" },
+  { "Slam Nieoczywisty" = "Slam Nieoczywisty.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]

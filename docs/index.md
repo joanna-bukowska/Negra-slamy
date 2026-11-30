@@ -10,15 +10,15 @@ icon: lucide/house-heart
 | ----- | -------------------------------- | ---------- | --------- | -------------- |
 | 1     | Biblioteka Witomino              | 18.11.2024 | Gdynia    | pierwsza runda |
 | 2     | Biblioteka Witomino              | 21.03.2025 | Gdynia    | II miejsce     |
-| 3     | Biblioteka Witomino              | 17.11.2025 | Gdynia    | III miejsce    |
-| 4     | Slam na Długiej                  | 28.01.2026 | Gdańsk    | I miejsce      |
-| 5     | Biblioteka Witomino              | 20.03.2026 | Gdynia    | pierwsza runda |
-| 6     | Tupot poetycki                   | 21.03.2026 | Bydgoszcz | pierwsza runda |
-| 7     | Pomorska Biblioteka Pedagogiczna | 27.03.2026 | Słupsk    | I miejsce      |
-| 8     | Desdemona                        | 07.05.2026 | Gdynia    | druga runda    |
-| 9     | Sopoteka                         | 15.05.2026 | Sopot     | pierwsza runda |
-| 10    | Data                             | Data       | Data      | Data           |
-| 11    | Data                             | Data       | Data      | Data           |
+| 3     | Slam Queerowy                    | 09.10.2025 | Gdańsk    | druga runda    |
+| 4     | Biblioteka Witomino              | 17.11.2025 | Gdynia    | III miejsce    |
+| 5     | Slam na Długiej                  | 28.01.2026 | Gdańsk    | I miejsce      |
+| 6     | Biblioteka Witomino              | 20.03.2026 | Gdynia    | pierwsza runda |
+| 7     | Tupot poetycki                   | 21.03.2026 | Bydgoszcz | pierwsza runda |
+| 8     | Pomorska Biblioteka Pedagogiczna | 27.03.2026 | Słupsk    | I miejsce      |
+| 9     | Desdemona                        | 07.05.2026 | Gdynia    | druga runda    |
+| 10    | Sopoteka                         | 15.05.2026 | Sopot     | pierwsza runda |
+| 11    | Slam Nieoczywisty                | 25.05.2026 | Gdańsk    | I miejsce      |
 | 12    | Data                             | Data       | Data      | Data           |
 | 13    | Data                             | Data       | Data      | Data           |
 | 14    | Data                             | Data       | Data      | Data           |
