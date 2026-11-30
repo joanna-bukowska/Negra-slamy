@@ -154,4 +154,27 @@ pożreć żywcem<br>
 ale walczę<br>
 bronię tego co moje<br>
 ile razy upadam<br>
-tyle razy wstaję
+tyle razy wstaję<br><br>
+
+#### 20.03.2026
+
+## \*\*\*
+
+zejdź z dachu<br>
+z anteną wszystko w porządku<br>
+czemu toster do łazienki niesiesz<br>
+przecież nie ma chleba<br>
+oj chyba potężną migrenę wyczuwasz<br>
+tyle tych apapów<br>
+co? nie ja nie lubię bondage’u<br>
+nie mam liny<br>
+no prawda szkoda że wyżej nie mieszkamy<br>
+fajniejszy byłby widok<br>
+nie wiem o której następny pociąg<br>
+ja i tak autobusem jadę<br>
+nie no dobrze że gazu nie mamy<br>
+wolę indukcję<br>
+a tak przydałby się jakiś staw<br>
+popatrzyłby na kaczuszki<br>
+masz rację przydałoby się naostrzyć noże<br>
+są bardzo tępe<br><br>

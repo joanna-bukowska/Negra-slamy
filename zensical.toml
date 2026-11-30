@@ -14,6 +14,10 @@ nav = [
   { "Strona startowa" = "index.md" },
   { "Biblioteka Witomino" = "Biblioteka Witomino.md" },
   { "Slam na Długiej" = "Slam na Długiej.md" },
+  { "Tupot poetycki" = "Tupot Poetycki.md" },
+  { "Pomorska Biblioteka Pedagogiczna" = "Pomorska Biblioteka Pedagogiczna.md" },
+  { "Desdemona" = "Desdemona.md" },
+  { "Sopoteka" = "Sopoteka.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]
