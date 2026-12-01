@@ -19,11 +19,11 @@ icon: lucide/house-heart
 | 9     | Desdemona                        | 07.05.2026 | Gdynia    | druga runda    |
 | 10    | Sopoteka                         | 15.05.2026 | Sopot     | pierwsza runda |
 | 11    | Slam Nieoczywisty                | 25.05.2026 | Gdańsk    | I miejsce      |
-| 12    | Data                             | Data       | Data      | Data           |
-| 13    | Data                             | Data       | Data      | Data           |
-| 14    | Data                             | Data       | Data      | Data           |
-| 15    | Data                             | Data       | Data      | Data           |
-| 16    | Data                             | Data       | Data      | Data           |
+| 12    | Slam Queerowy                    | 04.06.2026 | Gdańsk    | pierwsza runda |
+| 13    | Gdyńskie Centrum Filmowe         | 10.06.2026 | Gdynia    | II miejsce     |
+| 14    | Teatr BOTO                       | 12.06.2026 | Sopot     | pierwsza runda |
+| 15    | Biblioteka Witomino              | 22.06.2026 | Gdynia    | pierwsza runda |
+| 16    | Slam Lang                        | 05.07.2026 | Gdańsk    | półfinał       |
 | 17    | Data                             | Data       | Data      | Data           |
 | 18    | Data                             | Data       | Data      | Data           |
 | 19    | Data                             | Data       | Data      | Data           |

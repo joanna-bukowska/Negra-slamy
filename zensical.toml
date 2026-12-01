@@ -20,6 +20,9 @@ nav = [
   { "Desdemona" = "Desdemona.md" },
   { "Sopoteka" = "Sopoteka.md" },
   { "Slam Nieoczywisty" = "Slam Nieoczywisty.md" },
+  { "Gdyńskie Centrum Filmowe" = "Gdyńskie Centrum Filmowe.md" },
+  { "Teatr BOTO" = "Teatr BOTO.md" },
+  { "Slam Lang" = "Slam Lang.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]

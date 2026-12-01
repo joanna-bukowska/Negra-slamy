@@ -178,3 +178,29 @@ a tak przydałby się jakiś staw<br>
 popatrzyłby na kaczuszki<br>
 masz rację przydałoby się naostrzyć noże<br>
 są bardzo tępe<br><br>
+
+#### 22.06.2026
+
+## Tata
+
+podnoszę na Ciebie wzrok<br>
+i widzę że na bluzę coś skapnęło<br>
+otworzyłam szerzej oczy<br>
+nie spodziewałam się<br>
+że po tylu latach<br>
+emocjonalnej suszy<br>
+i ograniczeń ekspresji<br>
+dasz mi taki znak<br>
+po Tobie mam twarz<br>
+emocji rój<br>
+i zakaz ich wypuszczania<br>
+tęsknotę też mam<br>
+zastanawiam się nie raz<br>
+jak wygląda teraz nasza rzeczka<br>
+czy ktoś jej dogląda<br>
+chciałabym znowu mieć naście lat<br>
+dać się pochłaniać przez wody głębokie<br>
+i u Twojego boku<br>
+patrzeć na świat<br>
+Ty dałeś mi życie<br>
+a ja nadałam mu smak<br><br>

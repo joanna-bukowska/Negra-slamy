@@ -13,7 +13,13 @@
         <loc>https://www.example.com/Desdemona/</loc>
       </url>
       <url>
+        <loc>https://www.example.com/Gdy%C5%84skie%20Centrum%20Filmowe/</loc>
+      </url>
+      <url>
         <loc>https://www.example.com/Pomorska%20Biblioteka%20Pedagogiczna/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/Slam%20Lang/</loc>
       </url>
       <url>
         <loc>https://www.example.com/Slam%20Nieoczywisty/</loc>
@@ -26,6 +32,9 @@
       </url>
       <url>
         <loc>https://www.example.com/Sopoteka/</loc>
+      </url>
+      <url>
+        <loc>https://www.example.com/Teatr%20BOTO/</loc>
       </url>
       <url>
         <loc>https://www.example.com/Tupot%20Poetycki/</loc>
