@@ -23,6 +23,11 @@ nav = [
   { "Gdyńskie Centrum Filmowe" = "Gdyńskie Centrum Filmowe.md" },
   { "Teatr BOTO" = "Teatr BOTO.md" },
   { "Slam Lang" = "Slam Lang.md" },
+  { "Lawendowa" = "Lawendowa.md" },
+  { "Slam w Blokowisku" = "Slam w Blokowisku.md" },
+  { "Eliminacje Ostatniej Szansy" = "Eliminacje Ostatniej Szansy.md" },
+  { "Plener Literacki" = "Plener Literacki.md" },
+  { "Slam czarno-biały" = "Slam czarno-biały.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]

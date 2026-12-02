@@ -24,13 +24,13 @@ icon: lucide/house-heart
 | 14    | Teatr BOTO                       | 12.06.2026 | Sopot     | pierwsza runda |
 | 15    | Biblioteka Witomino              | 22.06.2026 | Gdynia    | pierwsza runda |
 | 16    | Slam Lang                        | 05.07.2026 | Gdańsk    | półfinał       |
-| 17    | Data                             | Data       | Data      | Data           |
-| 18    | Data                             | Data       | Data      | Data           |
-| 19    | Data                             | Data       | Data      | Data           |
-| 20    | Data                             | Data       | Data      | Data           |
-| 21    | Data                             | Data       | Data      | Data           |
-| 22    | Data                             | Data       | Data      | Data           |
-| 23    | Data                             | Data       | Data      | Data           |
+| 17    | Lawendowa                        | 07.07.2026 | Gdańsk    | półfinał       |
+| 18    | Teatr BOTO                       | 15.07.2026 | Sopot     | półfinał       |
+| 19    | Slam w Blokowisku                | 23.07.2026 | Gdańsk    | pierwsza runda |
+| 20    | Eliminacje Ostatniej Szansy      | 25.07.2026 | Poznań    | półfinał       |
+| 21    | Plener Literacki                 | 01.08.2026 | Gdynia    | pierwsza runda |
+| 22    | Teatr BOTO                       | 21.08.2026 | Sopot     | II miejsce     |
+| 23    | Slam czarno-biały                | 28.08.2026 | Tczew     | druga runda    |
 | 24    | Data                             | Data       | Data      | Data           |
 | 25    | Data                             | Data       | Data      | Data           |
 | 26    | Data                             | Data       | Data      | Data           |
