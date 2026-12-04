@@ -89,4 +89,61 @@ kiedy zbiera się tylko na wymioty<br>
 jak budzić<br>
 gdy nie budzi się już nic<br>
 poczucie sensu poszło spać<br>
-kurwa mać
+kurwa mać<br><br>
+
+#### 06.09.2026
+
+## Wmurowano mnie w schemat
+
+wmurowali mnie w ramy kogoś kim nie byłam<br>
+kim nie chciałam być<br>
+i kim nie jestem
+
+żyłam życiem ułożonej panny<br>
+oddanej dewotki<br>
+piątkowej uczennicy<br>
+cnotki niewydymki
+
+dzień dobry dziękuję przepraszam<br>
+tak uczyli od przedszkola<br>
+ładny uśmiech grzeczna fryzura<br>
+celujące oceny i osiągnięcia sportowe
+
+Zdrowaś Mario łaskiś pełna<br>
+uchowaj dobry boże<br>
+chroń mnie przed tob<br>
+ze sobą sobie poradzę
+
+wsadzono mi kij<br>
+którego teraz powoli się pozbywam<br>
+zmęczyłam się<br>
+swoim awatarem<br>
+nosiłam maski na długo przed covidem<br>
+ukryłam siebie w skrzyni w szafie<br>
+gdzie było przejście do Narni<br>
+i ją ukradli
+
+zmęczyłam się swoim ciałem<br>
+zatrzymało się w pół kroku<br>
+i powiedziało basta<br>
+dalej tym tempem nie idziemy <br>
+albo znajdziesz nowy tor<br>
+albo rzucamy się na tory
+
+ja pierdole kurwa mać<br>
+tak się sama nauczyłam<br>
+figlarny uśmiech środkowy palec<br>
+wycelowany w złych terapeutó<br>
+i cele które tylko mnie interesują
+
+walczę o życie<br>
+które mi kiedyś odebrano<br>
+jak jestem zła to tylko dlatego<br>
+że nie dostałam czego chciałam<br>
+daj mi to
+
+podaj mi tę cegłę<br>
+kijem już mieszam zapraw<br>
+zaprawiam się w boju o siebie<br>
+buduję nowy dom<br>
+i nie będzie to patodeweloperka

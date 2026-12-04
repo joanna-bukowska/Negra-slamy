@@ -28,6 +28,8 @@ nav = [
   { "Eliminacje Ostatniej Szansy" = "Eliminacje Ostatniej Szansy.md" },
   { "Plener Literacki" = "Plener Literacki.md" },
   { "Slam czarno-biały" = "Slam czarno-biały.md" },
+  { "Slam na Babim Lecie" = "Slam na Babim Lecie.md" },
+  { "Slam na 100czni" = "Slam na 100czni.md" },
 ]
 
 # extra_css = ["stylesheets/extra.css"]

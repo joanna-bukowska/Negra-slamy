@@ -12,13 +12,13 @@ icon: lucide/house-heart
 | 2     | Biblioteka Witomino              | 21.03.2025 | Gdynia    | II miejsce     |
 | 3     | Slam Queerowy                    | 09.10.2025 | Gdańsk    | druga runda    |
 | 4     | Biblioteka Witomino              | 17.11.2025 | Gdynia    | III miejsce    |
-| 5     | Slam na Długiej                  | 28.01.2026 | Gdańsk    | I miejsce      |
+| 5     | Slam na Długiej                  | 28.01.2026 | Gdańsk    | **I miejsce**  |
 | 6     | Biblioteka Witomino              | 20.03.2026 | Gdynia    | pierwsza runda |
 | 7     | Tupot poetycki                   | 21.03.2026 | Bydgoszcz | pierwsza runda |
-| 8     | Pomorska Biblioteka Pedagogiczna | 27.03.2026 | Słupsk    | I miejsce      |
+| 8     | Pomorska Biblioteka Pedagogiczna | 27.03.2026 | Słupsk    | **I miejsce**  |
 | 9     | Desdemona                        | 07.05.2026 | Gdynia    | druga runda    |
 | 10    | Sopoteka                         | 15.05.2026 | Sopot     | pierwsza runda |
-| 11    | Slam Nieoczywisty                | 25.05.2026 | Gdańsk    | I miejsce      |
+| 11    | Slam Nieoczywisty                | 25.05.2026 | Gdańsk    | **I miejsce**  |
 | 12    | Slam Queerowy                    | 04.06.2026 | Gdańsk    | pierwsza runda |
 | 13    | Gdyńskie Centrum Filmowe         | 10.06.2026 | Gdynia    | II miejsce     |
 | 14    | Teatr BOTO                       | 12.06.2026 | Sopot     | pierwsza runda |
@@ -31,10 +31,13 @@ icon: lucide/house-heart
 | 21    | Plener Literacki                 | 01.08.2026 | Gdynia    | pierwsza runda |
 | 22    | Teatr BOTO                       | 21.08.2026 | Sopot     | II miejsce     |
 | 23    | Slam czarno-biały                | 28.08.2026 | Tczew     | druga runda    |
-| 24    | Data                             | Data       | Data      | Data           |
-| 25    | Data                             | Data       | Data      | Data           |
-| 26    | Data                             | Data       | Data      | Data           |
-| 27    | Data                             | Data       | Data      | Data           |
-| 28    | Data                             | Data       | Data      | Data           |
-| 29    | Data                             | Data       | Data      | Data           |
-| 30    | Data                             | Data       | Data      | Data           |
+| 24    | Slam na Babim Lecie              | 29.08.2026 | Gdańsk    | II miejsce     |
+| 25    | Slam Lang                        | 06.09.2026 | Gdańsk    | pierwsza runda |
+| 26    | Teatr BOTO                       | 18.09.2026 | Sopot     | druga runda    |
+| 27    | Slam w Blokowisku                | 10.10.2026 | Gdańsk    | II miejsce     |
+| 28    | Slam na 100czni                  | 15.10.2026 | Gdańsk    | pierwsza runda |
+| 29    | Teatr BOTO                       | 23.10.2026 | Sopot     | druga runda    |
+| 30    | Lawendowa                        | 18.11.2026 | Gdańsk    | druga runda    |
+| 31    | Biblioteka Witomino              | 23.11.2026 | Gdynia    | pierwsza runda |
+| 32    | Slam na 100czni                  | 26.11.2026 | Gdańsk    | **I miejsce**  |
+| 33    | Tupot poetycki                   | 27.11.2026 | Bydgoszcz | pierwsza runda |

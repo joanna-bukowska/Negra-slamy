@@ -132,5 +132,3 @@ uduś mnie nią błagam<br>
 ale Ty zakrywasz mi nią oczy<br>
 przytulasz po raz ostatni<br>
 i odchodzisz
-
-chcę więcej

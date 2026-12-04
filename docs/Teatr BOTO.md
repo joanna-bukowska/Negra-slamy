@@ -347,4 +347,202 @@ na dobre tory
 ja ci mówię chcę się zabić<br>
 ty mi mówisz<br>
 to dobrze!<br>
-w końcu wiesz czego chcesz
+w końcu wiesz czego chcesz<br><br>
+
+#### 18.09.2026
+
+## Taniec odbijany
+
+zaczyna grać muzyka<br>
+a ona nie pytając<br>
+zaczyna ze mną taniec<br>
+ona w czarnej sukni<br>
+ja w czarnej chuście<br>
+parkiet pokrywa mgła<br>
+i duszące powietrze<br>
+gdy próbuję się rozejrzeć<br>
+ona przywraca mnie do ustawień fabrycznych
+
+odbijany
+
+tańczę z Tobą<br>
+chustę odłożyłam<br>
+rozglądam się wokół<br>
+jest przejrzysty wakacyjny poranek<br>
+z radością patrzę ci w oczy<br>
+a najbardziej<br>
+lubię patrzeć w twoje oczy<br>
+które wpatrują się w moje
+
+odbijany
+
+ona tańczy z tobą<br>
+hola veto stop<br>
+nie taka była umowa<br>
+straciłam czujność<br>
+ganię się za to<br>
+rozglądam się<br>
+szukam narzędzia żeby ją przegonić<br>
+rozpędzam się i wpadam pomiędzy was
+
+odbijany
+
+tańczę z nią<br>
+a Ty siedzisz na parkiecie zmęczony<br>
+zakładam jej pętle na szyję<br>
+a ona zdziwiona<br>
+że zabrałam jej znak rozpoznawczy<br>
+zbliżam się do jej warg<br>
+i przekazuję taki sam komunikat<br>
+jak żulowi na dworcu we Wrzeszczu<br>
+wypierdalaj<br>
+wiem że bez sensu podjudzam<br>
+ale nie poddam się bez walki
+
+odbijany
+
+lądujesz w moich ramionach<br>
+unoszę cię tak<br>
+jak w dirty dancing<br>
+piruet obrót zaraz dostanę kręćka<br>
+mój świat kręci się wokół ciebie<br>
+a Twój wokół mojego<br>
+kiedy widzę Twój uśmiech<br>
+nie potrzebuję widzieć nic innego
+
+taniec przytulaniec
+
+wiem że to nie koniec danse macabre<br>
+bo ona tam jest<br>
+i patrzy na nas<br>
+i czeka na najdrobniejszy błąd<br>
+na najmniejsze potknięcie<br>
+ale ja nie po to tyle trenowałam<br>
+żeby już się ukłonić i ze sceny zejść
+
+(z tej na razie mogę)
+
+## Kocham z Tobą być
+
+chciałabym żeby po tym wierszu każdy z Was dostał cukrzycy
+
+Zijuś<br>
+powiedzieć, że Cię kocham to jak nic nie powiedzieć<br>
+nikt mi nigdy nie powiedział, że miłość może być tak rozlana<br>
+bo nie kocham tylko Ciebie
+
+kocham po prostu z Tobą być<br>
+rozmawiać, spacerować i się całować <br>
+mieć przygody i zmartwienia <br>
+lub zwyczajnie żyć
+
+kocham z Tobą chudnąć i z Tobą tyć
+
+kocham z Tobą jeść we Wrocławiu śniadanie<br>
+i wracać przez pół Polski na wieczór<br>
+by wziąć udział w Sopocie na slamie
+
+z Tobą mogę jeść maka o północy<br>
+i śniadanie o siódmej rano<br>
+spotykać się z rodziną<br>
+ale wiesz, że do teściowej nigdy nie powiem "mamo"
+
+(...)<br><br>
+
+#### 23.10.2026
+
+## Chcę napisać piosenkę
+
+ale brakuje mi melodii
+słowa jeszcze jakieś znajdę
+jak da bóg nawet cenzuralne
+
+czy można wiersz biały zaśpiewać
+białym śpiewem
+ululać publikę do snu
+błękitnym powiewem
+
+a czekaj miało być biało i niewinnie
+ale to nie wyjdzie
+za dużo złości we mnie
+a me imię to czarna
+
+owca
+dwie owce
+baran
+
+a ja nawet nie mam ADHD
+
+dobra daj ten Medikinet
+
+jedziemy po zioło
+na targowisko
+ludzi pełno wkoło
+a nawet jakieś psisko
+
+Chryste pranie
+może lepiej zacząć od szukania nut
+w całej nucie sama prawda
+w półnucie... półprosta
+ćwiartka to jest do wypicia
+może wtedy ta melodia popłynie
+
+mówisz że masz dla mnie rytm
+który ci wybił na pośladkach
+pewien poeta co na slam przychodzi
+lecz nie slamuje
+
+mówisz chodź
+ten rytm jest bardzo prosty
+
+ja ci mówię
+
+nie
+dziękuję
+wolę Smoka z Bydgoszczy
+
+## \*\*\*
+
+zamknęłam się w celi<br>
+nie za karę<br>
+lecz prewencyjnie
+
+wspomnienie o Tobie<br>
+szarpie mnie za włosy<br>
+odchyla nimi głowę<br>
+i zaczyna całować szyję<br>
+następnie wgryza się w nią<br>
+i zostawia malinki
+
+tracę oddech<br>
+tracę rozum<br>
+chcę więcej
+
+przykuwasz moje dłonie do ściany<br>
+ja przykuwam moją uwagę do Ciebie<br>
+nie odrywam od Ciebie moich oczu<br>
+ty zaczynasz odrywać ode mnie moje ubranie
+
+tracę ochronę<br>
+tracę nadzieję<br>
+chcę więcej
+
+siadasz na przeciwko mojego zniewolonego ciała<br>
+i zaczynasz śpiewać piosenkę<br>
+moje ciało przechodzi dreszcz za dreszczem<br>
+skurcz za skurczem<br>
+ból za bólem<br>
+chcę więcej
+
+wstajesz i wychodzisz<br>
+odchodząc zabierz mnie krzyczę<br>
+wracasz<br>
+podchodzisz do mnie<br>
+szelmowsko się uśmiechasz<br>
+bierzesz czarną chustę<br>
+uduś mnie nią błagam<br>
+ale Ty zakrywasz mi nią oczy<br>
+przytulasz po raz ostatni<br>
+i odchodzisz
+
+chcę więcej
