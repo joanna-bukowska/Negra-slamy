@@ -1,0 +1,29 @@
+@media screen and (max-width: 767px) {
+    .md-typeset table:not([class]) {
+        width: 100%;
+        table-layout: auto;
+    }
+    .md-typeset table:not([class]) th,
+    .md-typeset table:not([class]) td {
+        padding: 0.3em 0.25em;
+        font-size: 0.7rem;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+    .md-typeset table:not([class]) th:first-child,
+    .md-typeset table:not([class]) td:first-child {
+        width: 2rem;
+        min-width: 2rem;
+        white-space: nowrap;
+    }
+    .md-typeset table:not([class]) th:nth-child(3),
+    .md-typeset table:not([class]) td:nth-child(3) {
+        width: 2rem;
+        min-width: 2rem;
+        white-space: nowrap;
+    }
+    .md-typeset table:not([class]) tr:first-child th:first-child,
+    .md-typeset table:not([class]) td:first-child {
+        text-align: center;
+    }
+}
