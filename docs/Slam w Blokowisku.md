@@ -39,9 +39,7 @@ o ile on w ogóle potrafi czuć
 i nie wiem przez ile przypadków mam jeszcze odmienić miłość<br>
 ale wiem że Ty odmieniasz mi życie<br><br>
 
-# Resurgam Slam
-
-#### 10.10.2026
+#### 10.10.2026, Resurgam Slam
 
 ## Wsadzono mnie w schemat
 
@@ -340,3 +338,54 @@ siostro<br>
 moje myśli znasz też<br>
 siostro<br>
 kiedy dasz moją śmierć?<br><br>
+
+#### 05.12.2026, Koniec
+
+## Chcę otworzyć Twoją głowę
+
+chcę wycisnąć z Twoich ust słowa<br>
+których nie potrzebujesz<br>
+i tak jak sok z granatu<br>
+wyściskać<br>
+brudzić się czerwoną cieczą<br>
+niech spływa i daje znać<br>
+że coś już się kończy
+
+chcę otworzyć Twoją głowę<br>
+i delikatnie wyciągać pensetą<br>
+wszystkie kolce<br>
+którymi ranisz się codziennie<br>
+które wchodzą między zdania<br>
+słowa<br>
+nas
+
+chcę otulić Cię kocem podobnego do kociego futerka<br>
+niech ociepli samotne wieczory <br>
+stopi bryłę niejodowanej soli<br>
+by łzy były już tylko słodkie <br>
+albo umami
+
+chcę zabić w Tobie boga<br>
+a potem Ciebie ustawić na piedestale<br>
+widok z góry jest zupełnie inny<br>
+nie uniżaj się <br>
+walcz<br>
+rozpychaj pięściami<br>
+gryź kop KRZYCZ <br>
+niech świat wie<br>
+że tu jesteś
+
+mimo że nie umiem tańczyć<br>
+przetańczymy całą noc<br>
+zaczniemy w butach a skończymy bez nich<br>
+takie końce lubię najbardziej<br>
+bose stopy będą kroczyć<br>
+grzęznąć w piasku<br>
+docierać do źródła<br>
+do wody<br>
+tafli przejrzystej<br>
+ta czystość wleje się w nas<br>
+utopimy w niej nasze smutki
+
+wizje może utopijne<br>
+ale ja lubię pływać

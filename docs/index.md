@@ -23,7 +23,7 @@ icon: lucide/house-heart
 | 13  | Gdyńskie Centrum Filmowe         | 10.06.2026 | Gdynia    | II miejsce     |
 | 14  | Teatr BOTO                       | 12.06.2026 | Sopot     | pierwsza runda |
 | 15  | Biblioteka Witomino              | 22.06.2026 | Gdynia    | pierwsza runda |
-| 16  | Slam Lang                        | 05.07.2026 | Gdańsk    | półfinał       |
+| 16  | Slam Lang vol. 8                 | 05.07.2026 | Gdańsk    | półfinał       |
 | 17  | Lawendowa                        | 07.07.2026 | Gdańsk    | półfinał       |
 | 18  | Teatr BOTO                       | 15.07.2026 | Sopot     | półfinał       |
 | 19  | Slam w Blokowisku                | 23.07.2026 | Gdańsk    | pierwsza runda |
@@ -32,7 +32,7 @@ icon: lucide/house-heart
 | 22  | Teatr BOTO                       | 21.08.2026 | Sopot     | II miejsce     |
 | 23  | Slam czarno-biały                | 28.08.2026 | Tczew     | druga runda    |
 | 24  | Slam na Babim Lecie              | 29.08.2026 | Gdańsk    | II miejsce     |
-| 25  | Slam Lang                        | 06.09.2026 | Gdańsk    | pierwsza runda |
+| 25  | Slam Lang vol. 9                 | 06.09.2026 | Gdańsk    | pierwsza runda |
 | 26  | Teatr BOTO                       | 18.09.2026 | Sopot     | druga runda    |
 | 27  | Slam w Blokowisku                | 10.10.2026 | Gdańsk    | II miejsce     |
 | 28  | Slam na 100czni                  | 15.10.2026 | Gdańsk    | pierwsza runda |
@@ -41,4 +41,11 @@ icon: lucide/house-heart
 | 31  | Biblioteka Witomino              | 23.11.2026 | Gdynia    | pierwsza runda |
 | 32  | Slam na 100czni                  | 26.11.2026 | Gdańsk    | **I miejsce**  |
 | 33  | Tupot poetycki                   | 27.11.2026 | Bydgoszcz | pierwsza runda |
-| 34  | Slam w Blokowisku                | 05.06.2026 | Gdańsk    | pierwsza runda |
+| 34  | Slam w Blokowisku                | 05.12.2026 | Gdańsk    | pierwsza runda |
+| 35  | Slam Lang vol. 10                | 13.12.2026 | Gdańsk    | pierwsza runda |
+
+## Slamy poetyckie, w które poprowadziłam:
+
+| Nr  | Slam          | Data       | Miasto    |
+| --- | ------------- | ---------- | --------- |
+| 1   | Słowo w Ruchu | 11.12.2026 | Wejherowo |

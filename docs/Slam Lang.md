@@ -146,4 +146,56 @@ podaj mi tę cegłę<br>
 kijem już mieszam zapraw<br>
 zaprawiam się w boju o siebie<br>
 buduję nowy dom<br>
-i nie będzie to patodeweloperka
+i nie będzie to patodeweloperka<br><br>
+
+#### 13.12.2026
+
+## Chcę otworzyć Twoją głowę
+
+chcę wycisnąć słowa<br>
+których nie potrzebujesz<br>
+i tak jak sok z granatu<br>
+wyściskać<br>
+brudzić się czerwoną cieczą<br>
+niech spływa i daje znać<br>
+że coś już się kończy
+
+chcę otworzyć Twoją głowę<br>
+i delikatnie wyciągać pęsetą<br>
+wszystkie kolce<br>
+którymi ranisz się codziennie<br>
+by nie wchodziły między zdania<br>
+słowa<br>
+nas
+
+chcę otulić Cię kocem podobnego<br>
+do kociego futerka<br>
+niech ociepli samotne wieczory<br>
+stopi bryłę niejodowanej soli<br>
+by łzy były już tylko słodkie <br>
+albo umami
+
+chcę zabić w Tobie boga<br>
+a potem Ciebie ustawić na piedestale<br>
+widok z góry jest zupełnie inny<br>
+nie uniżaj się <br>
+walcz<br>
+rozpychaj pięściami<br>
+gryź kop KRZYCZ<br>
+niech świat wie<br>
+że tu jesteś
+
+mimo że nie umiem tańczyć<br>
+przetańczymy całą noc<br>
+zaczniemy w butach<br>
+a skończymy bez nich<br>
+takie końce lubię najbardziej<br>
+bose stopy będą kroczyć<br>
+zapadać się w piasku<br>
+docierać do źródła<br>
+tafli przejrzystej<br>
+ta czystość wleje się w nas<br>
+utopimy w niej nasze smutki<br>
+
+wizje może utopijne<br>
+ale ja lubię pływać
