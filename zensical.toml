@@ -32,8 +32,8 @@ nav = [
   { "Slam na 100czni" = "Slam na 100czni.md" },
 ]
 
-extra_css = ["stylesheets/extra.css"]
-# extra_javascript = ["javascripts/extra.js"]
+extra_css = ["stylesheets/extra-v2.css"]
+extra_javascript = ["javascripts/extra-v2.js"]
 
 [project.theme]
 # variant = "classic"

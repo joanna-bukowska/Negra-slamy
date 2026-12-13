@@ -1,0 +1,50 @@
+@media screen and (max-width: 767px) {
+  .md-typeset table:not([class]) {
+    width: 100%;
+    table-layout: auto;
+  }
+  .md-typeset table:not([class]) th,
+  .md-typeset table:not([class]) td {
+    padding: 0.3em 0.25em;
+    font-size: 0.7rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .md-typeset table:not([class]) th:first-child,
+  .md-typeset table:not([class]) td:first-child {
+    width: 2rem;
+    min-width: 2rem;
+    white-space: nowrap;
+  }
+  .md-typeset table:not([class]) th:nth-child(3),
+  .md-typeset table:not([class]) td:nth-child(3) {
+    width: 2rem;
+    min-width: 2rem;
+    white-space: nowrap;
+  }
+  .md-typeset table:not([class]) tr:first-child th:first-child,
+  .md-typeset table:not([class]) td:first-child {
+    text-align: center;
+  }
+}
+
+.md-typeset table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.md-typeset table tbody tr[data-slam-link]:hover,
+.md-typeset table tbody tr[data-slam-link]:focus-within {
+  background-color: rgba(128, 128, 128, 0.16);
+  cursor: pointer;
+}
+
+.md-typeset table tbody tr[data-slam-link] a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.md-typeset table tbody tr[data-slam-link]:focus {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: -2px;
+}
