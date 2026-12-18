@@ -453,52 +453,52 @@ ale wiesz, że do teściowej nigdy nie powiem "mamo"
 
 ## Chcę napisać piosenkę
 
-ale brakuje mi melodii
-słowa jeszcze jakieś znajdę
+ale brakuje mi melodii<br>
+słowa jeszcze jakieś znajdę<br>
 jak da bóg nawet cenzuralne
 
-czy można wiersz biały zaśpiewać
-białym śpiewem
-ululać publikę do snu
+czy można wiersz biały zaśpiewać<br>
+białym śpiewem<br>
+ululać publikę do snu<br>
 błękitnym powiewem
 
-a czekaj miało być biało i niewinnie
-ale to nie wyjdzie
-za dużo złości we mnie
+a czekaj miało być biało i niewinnie<br>
+ale to nie wyjdzie<br>
+za dużo złości we mnie<br>
 a me imię to czarna
 
-owca
-dwie owce
+owca<br>
+dwie owce<br>
 baran
 
 a ja nawet nie mam ADHD
 
 dobra daj ten Medikinet
 
-jedziemy po zioło
-na targowisko
-ludzi pełno wkoło
+jedziemy po zioło<br>
+na targowisko<br>
+ludzi pełno wkoło<br>
 a nawet jakieś psisko
 
-Chryste pranie
-może lepiej zacząć od szukania nut
-w całej nucie sama prawda
-w półnucie... półprosta
-ćwiartka to jest do wypicia
+Chryste pranie<br>
+może lepiej zacząć od szukania nut<br>
+w całej nucie sama prawda<br>
+w półnucie... półprosta<br>
+ćwiartka to jest do wypicia<br>
 może wtedy ta melodia popłynie
 
-mówisz że masz dla mnie rytm
-który ci wybił na pośladkach
-pewien poeta co na slam przychodzi
+mówisz że masz dla mnie rytm<br>
+który ci wybił na pośladkach<br>
+pewien poeta co na slam przychodzi<br>
 lecz nie slamuje
 
-mówisz chodź
+mówisz chodź<br>
 ten rytm jest bardzo prosty
 
 ja ci mówię
 
-nie
-dziękuję
+nie<br>
+dziękuję<br>
 wolę Smoka z Bydgoszczy
 
 ## \*\*\*
