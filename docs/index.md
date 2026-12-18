@@ -20,7 +20,7 @@ icon: lucide/house-heart
 | 10  | [Sopoteka](Sopoteka.md#15052026)                                                     | 15.05.2026 | Sopot     | pierwsza runda |
 | 11  | [Slam Nieoczywisty](Slam%20Nieoczywisty.md#25052026)                                 | 25.05.2026 | Gdańsk    | **I miejsce**  |
 | 12  | [Slam Queerowy](Slam%20Queerowy.md#04062026)                                         | 04.06.2026 | Gdańsk    | pierwsza runda |
-| 13  | [Gdyńskie Centrum Filmowe](Gdyńskie%20Centrum%20Filmowe.md#10062026)                 | 10.06.2026 | Gdynia    | II miejsce     |
+| 13  | [Gdyńskie Centrum Filmowe](Gdyńskie%20Centrum%20Filmowe.md#10062026-temat-andrzej-wajda) | 10.06.2026 | Gdynia    | II miejsce     |
 | 14  | [Teatr BOTO](Teatr%20BOTO.md#12062026)                                               | 12.06.2026 | Sopot     | pierwsza runda |
 | 15  | [Biblioteka Witomino](Biblioteka%20Witomino.md#22062026)                             | 22.06.2026 | Gdynia    | pierwsza runda |
 | 16  | [Slam Lang vol. 8](Slam%20Lang.md#05072026)                                          | 05.07.2026 | Gdańsk    | półfinał       |
@@ -43,6 +43,7 @@ icon: lucide/house-heart
 | 33  | [Tupot poetycki](Tupot%20Poetycki.md#27112026)                                       | 27.11.2026 | Bydgoszcz | pierwsza runda |
 | 34  | [Slam w Blokowisku](Slam%20w%20Blokowisku.md#05122026-koniec)                        | 05.12.2026 | Gdańsk    | pierwsza runda |
 | 35  | [Slam Lang vol. 10](Slam%20Lang.md#13122026)                                         | 13.12.2026 | Gdańsk    | pierwsza runda |
+| 36  | [Gdyńskie Centrum Filmowe](Gdyńskie%20Centrum%20Filmowe.md#14122026-temat-krzysztof-zanussi) | 14.12.2026 | Gdynia    | półfinał       |
 
 ## Slamy poetyckie, w które poprowadziłam:
 

@@ -302,9 +302,8 @@ wychodzi z troski z miłości<br>
 tak bardzo kocha to dziecko że woli je nie urodzić<br>
 ona nie chce jednym telefonem miażdżyć dziecku dnia<br><br>
 
-###### ona to ja
-
-###### błagam nie mówcie tego mojej mamie
+ona to ja
+błagam nie mówcie tego mojej mamie
 
 ## Ja ci mówię
 

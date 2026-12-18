@@ -4,7 +4,7 @@ icon: lucide/clapperboard
 
 # Gdyńskie Centrum Filmowe
 
-#### 10.06.2026
+#### 10.06.2026 - temat: Andrzej Wajda
 
 ## Koń z Popiołów
 
@@ -161,4 +161,108 @@ wkurwia mnie że nie mogę być kim chce<br>
 nie poznasz nigdy całej mnie<br>
 bo otworzyć się ze wszystkim boję się
 
-wkurwia mnie…
+wkurwia mnie…<br><br>
+
+#### 14.12.2026 - temat: Krzysztof Zanussi
+
+## Życie to śmiertelna choroba przenoszona drogą płciową
+
+zapędziłam się w kozi róg<br>
+tracę sól
+
+z precyzją wycinam obrazek<br>
+to Dziadek
+
+obrazka nie można przytulić<br>
+gdy boli
+
+obrazek żartu nie opowie<br>
+ja mogę
+
+Na lekcji polskiego jest temat czasów.<br>
+"Wychodzę za mąż. Jasiu, jaki to czas?"<br>
+Czas najwyższy!
+
+ostatnie wspomnienie zapiekło<br>
+gdy ręką
+
+machałeś mi na pożegnanie<br>
+na amen
+
+chcę kupić kolejną herbatę<br>
+w podarek
+
+lecz w rękach ląduje znicz<br>
+a idź
+
+## Wrząca woda
+
+wrząca woda ożywia zasuszone liście herbaty<br>
+rozkwitają ponownie<br>
+rozwijają się
+
+z małej zasuszonej kuleczki<br>
+rośnie normalnej wielkości liść<br>
+mała gałązka
+
+te liście nadają wodzie barwy<br>
+to już nie jest ta sama woda<br>
+nabrała smaku
+
+możesz spróbować wielu barw<br>
+wybrać taką mieszankę<br>
+która najbardziej będzie Ciebie reprezentować
+
+a co jest Twoją wrzącą wodą?
+
+## O Końcu bez końca
+
+miska z płatkami bez mleka<br>
+mleko w misce bez płatków <br>
+róża bez płatków <br>
+człowiek bez kaszlu<br>
+kłamstwa nogi za krótkie <br>
+kopnięcie w kalendarz <br>
+piłka w siatce<br>
+świst w gwizdku <br>
+indyk w sobotę
+
+niedopowiedzenia<br>
+wypowiedzenia <br>
+rozdwojone jaźnie i włosy <br>
+świadectwo z paskiem<br>
+lub ojciec z paskiem<br>
+postać Uroborosa <br>
+lub piwo Borosa na spodniach Zii<br>
+a w piwie bąbelków brak <br>
+tak jak i w wannie
+
+postawienie kropki nad i<br>
+postawienie kloca<br>
+pusta gilza<br>
+spuszczenie<br>
+spuszczenie zasłony milczenia<br>
+nad tym że za szybko się spuścił <br>
+założenie spodni<br>
+złożenie broni<br>
+wywieszenie białej flagi<br>
+wypłynięcie na szerokie wody<br>
+a potem powrót do portu<br>
+syreni śpiew<br>
+a może to łabędzi śpiew?
+
+tenis w porcie<br>
+gem set mecz<br>
+zdmuchnięcie świeczek na torcie<br>
+ułożenie ostatniego puzzla<br>
+wyrwanie z kokonu<br>
+wyrwane z kontekstu<br>
+wyklucie<br>
+wyplucie<br>
+szach-mat<br>
+przekroczenie mety<br>
+jesieni życia <br>
+amen
+
+gdy poeta <br>
+(ukłon)
